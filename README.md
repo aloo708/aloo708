@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:cba6f7&height=180&section=header&text=aqib&fontSize=55&fontColor=cdd6f4&animation=fadeIn&fontAlignY=35&desc=arch%20linux%20%E2%80%A2%20hyprland%20%E2%80%A2%20caelestia%20shell&descAlignY=58&descSize=16&descColor=bac2de" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:cba6f7&height=180&section=header&text=AQIB&fontSize=55&fontColor=cdd6f4&animation=fadeIn&fontAlignY=35&desc=arch%20linux%20%E2%80%A2%20hyprland%20%E2%80%A2%20caelestia%20shell&descAlignY=58&descSize=16&descColor=bac2de" width="100%" />
 
 <!-- Minimal Pills / Badges -->
 <p>
