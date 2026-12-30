@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Minimalist Fastfetch-style Header -->
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=cba6f7&text=aqib@archlinux&height=80&fontSize=42&fontAlignY=55" />
+<!-- Header Typing SVG (JetBrains Mono) -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&duration=2500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/OS-Arch%20Linux-1e1e2e?style=for-the-badge&logo=archlinux&logoColor=89b4fa&labelColor=181825" />
@@ -15,7 +15,7 @@
 ---
 
 ```text
-      /\         aqib@archlinux
+      /\         AQIB
      /  \        --------------
     /\   \       OS      : Arch Linux x86_64
    /      \      WM      : Hyprland + Caelestia Shell
