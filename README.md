@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Typing SVG (JetBrains Mono) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=44&duration=2500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=600&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&duration=2500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
 
 <!-- Minimal Pills / Badges -->
 <p>
