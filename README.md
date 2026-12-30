@@ -1,9 +1,8 @@
 <div align="center">
 
-<!-- Header Typing SVG (JetBrains Mono) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&duration=2500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
+<!-- Minimalist Fastfetch-style Header -->
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=cba6f7&text=aqib@archlinux&height=80&fontSize=42&fontAlignY=55" />
 
-<!-- Minimal Pills / Badges -->
 <p>
   <img src="https://img.shields.io/badge/OS-Arch%20Linux-1e1e2e?style=for-the-badge&logo=archlinux&logoColor=89b4fa&labelColor=181825" />
   <img src="https://img.shields.io/badge/WM-Hyprland-1e1e2e?style=for-the-badge&logo=hyprland&logoColor=cba6f7&labelColor=181825" />
@@ -15,12 +14,12 @@
 
 ---
 
-### `~/whoami`
-
-```yaml
-os: Arch Linux (x86_64)
-wm: Hyprland + Caelestia Shell
-editor: Neovim
-studying: B.Tech CSE (Data Science)
-languages: C, C++
-focus: linux ricing, math, low-level systems
+```text
+      /\         aqib@archlinux
+     /  \        --------------
+    /\   \       OS      : Arch Linux x86_64
+   /      \      WM      : Hyprland + Caelestia Shell
+  /   ,,   \     Editor  : Neovim
+ /   |  |  -\    Shell   : Fish / Zsh
+/_-''    ''-_\   Langs   : C, C++
+                 Focus   : Linux Ricing, Math, Systems
