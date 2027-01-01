@@ -27,24 +27,7 @@
 
 ---
 
-### `~/dotfiles`
 
-<div align="center">
-  <a href="https://github.com/aloo708/dotfiles">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aloo708&repo=dotfiles&bg_color=181825&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=313244&border_radius=12" />
-  </a>
-</div>
-
----
-
-### `~/stats`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aloo708&show_icons=true&hide_border=true&bg_color=181825&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_radius=12" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aloo708&layout=compact&hide_border=true&bg_color=181825&title_color=cba6f7&text_color=cdd6f4&border_radius=12" />
-</div>
-
----
 
 ### `~/contributions`
 
