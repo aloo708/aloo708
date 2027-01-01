@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Top Animated Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:181825,100:cba6f7&height=100&section=header&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:181825,100:cba6f7&height=110&section=header&animation=fadeIn" width="100%" />
 
 <!-- Header Typing SVG (JetBrains Mono) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&duration=2500&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=2400&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&height=70&lines=AQIB;arch+linux+%E2%80%A2+hyprland;caelestia+shell" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/OS-Arch%20Linux-1e1e2e?style=for-the-badge&logo=archlinux&logoColor=89b4fa&labelColor=181825" />
@@ -28,9 +28,19 @@
                  Focus   : Linux Ricing, Math, Systems
 ```
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=2000&color=A6ADC8&center=true&vCenter=true&width=650&height=30&lines=%24+echo+%22simplicity+is+prerequisite+for+reliability%22;%24+cat+%2Fdev%2Fmind+%7C+grep+-i+%22math+%7C+systems%22" alt="Quote SVG" />
+</div>
+
 ---
 
-### `~/contributions`
+### `~/activity`
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=aloo708&hide_border=true&border_radius=12&background=181825&ring=cba6f7&fire=f5c2e7&currStreakLabel=cba6f7&sideLabels=cdd6f4&currStreakNum=cdd6f4&sideNums=cdd6f4&dates=a6adc8" alt="GitHub Streak" />
+</div>
+
+<br/>
 
 <div align="center">
   <img alt="github contribution grid snake animation" src="https://github.com/aloo708/aloo708/blob/output/github-contribution-grid-snake-dark.svg?raw=true" />
